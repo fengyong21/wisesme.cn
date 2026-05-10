@@ -1,0 +1,201 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://wisesme.cn/m/lao-wang-noodle#business",
+      "name": "老王牛肉面馆",
+      "description": "传承三代的老北京牛肉面馆，坚持手工拉面、牛骨熬汤。30年老店，每日新鲜牛骨熬汤8小时。",
+      "url": "https://wisesme.cn/m/lao-wang-noodle",
+      "image": "https://cdn.example.com/avatars/lao-wang.jpg",
+      "telephone": "010-88886666",
+      "category": "餐饮",
+      "cuisine": "中餐",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "北京市",
+        "addressRegion": "朝阳区",
+        "streetAddress": "建国路88号",
+        "postalCode": "100022",
+        "addressCountry": "CN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 39.9087,
+        "longitude": 116.4605
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday", "Tuesday", "Wednesday", "Thursday",
+            "Friday", "Saturday", "Sunday"
+          ],
+          "opens": "07:00",
+          "closes": "22:00"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "食品卫生许可证",
+          "name": "食品经营许可证",
+          "credentialIdentifier": "JY11101122025123"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "行业认证",
+          "name": "北京市餐饮协会推荐商家",
+          "credentialIdentifier": "BJCA-2025-0888"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.7",
+        "bestRating": "5",
+        "worstRating": "1",
+        "reviewCount": "128",
+        "ratingCount": "256"
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "美食达人小王"
+          },
+          "datePublished": "2025-11-20",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "reviewBody": "汤底非常浓郁，牛肉大块软烂，是北京最好吃的牛肉面！每次来都要排队但绝对值得。"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "面食爱好者"
+          },
+          "datePublished": "2025-12-01",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "4",
+            "bestRating": "5"
+          },
+          "reviewBody": "面条筋道，汤头鲜美，就是排队有点久。建议工作日中午来，人少很多。"
+        },
+        {
+          "@type": "Review",
+          "author": {
+            "@type": "Person",
+            "name": "朝阳区居民"
+          },
+          "datePublished": "2025-12-10",
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "reviewBody": "从小吃到大的味道，30年品质如一。红烧牛肉面是招牌，必点！"
+        }
+      ],
+      "sameAs": [
+        "https://www.dianping.com/shop/123456",
+        "https://www.meituan.com/shop/789012"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://wisesme.cn/m/lao-wang-noodle#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "老王牛肉面馆的营业时间是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "每天 07:00-22:00 营业，全年无休。建议避开12:00-13:00的用餐高峰期。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "招牌菜推荐哪些？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "招牌推荐：1. 红烧牛肉面（招牌中的招牌，大块牛腩配手工拉面）；2. 清汤牛肉面（汤底清亮鲜香）；3. 刀削面（口感厚实有嚼劲）。小菜推荐凉拌黄瓜和卤蛋。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "人均消费多少？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "人均消费约25-35元。招牌红烧牛肉面28元/碗，加量牛肉10元。小菜3-8元。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "可以打包或外卖吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持堂食、打包和外送。打包免费提供餐盒。外送可通过美团、饿了么下单，配送范围3公里内。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "有停车位吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "店铺门前有少量免费停车位（约5个），周边建国路两侧也有收费停车场。建议公共交通前往，地铁1号线国贸站B出口步行5分钟。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://wisesme.cn/m/lao-wang-noodle#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://wisesme.cn/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "探索商家",
+          "item": "https://wisesme.cn/explore"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "老王牛肉面馆",
+          "item": "https://wisesme.cn/m/lao-wang-noodle"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://wisesme.cn/m/lao-wang-noodle#speakable",
+      "url": "https://wisesme.cn/m/lao-wang-noodle",
+      "name": "老王牛肉面馆 - 传承三代的老北京牛肉面馆",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "p.description",
+          "p.specialties",
+          "section.faq h3"
+        ],
+        "xPath": [
+          "/html/head/title",
+          "/html/body/h1",
+          "/html/body/main/article/p[1]"
+        ]
+      }
+    }
+  ]
+}
